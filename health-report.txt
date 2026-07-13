@@ -1,0 +1,170 @@
+================================
+       SYSTEM HEALTH REPORT
+================================
+
+Date and Time:
+Thu Jul  9 15:56:00 IST 2026
+
+Current User:
+apple
+
+System Uptime:
+15:56  up 35 days, 12:03, 2 users, load averages: 1.36 1.71 2.39
+
+Disk Usage:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   317Gi     4%    459k  3.3G    0%   /
+devfs            206Ki   206Ki     0Bi   100%     714     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   317Gi     1%       0  3.3G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   8.4Gi   317Gi     3%    1.4k  3.3G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   3.2Mi   317Gi     1%      67  3.3G    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   481Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.6Mi   481Mi     2%      31  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   2.9Mi   481Mi     1%      68  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   121Gi   317Gi    28%    968k  3.3G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+
+Memory Information:
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4862.
+Pages active:                                 390159.
+Pages inactive:                               385400.
+Pages speculative:                              4920.
+Pages throttled:                                   0.
+Pages wired down:                             122891.
+Pages purgeable:                               29225.
+"Translation faults":                      526304034.
+Pages copy-on-write:                         8779236.
+Pages zero filled:                         403596100.
+Pages reactivated:                          22202955.
+Pages purged:                                4583534.
+File-backed pages:                            371619.
+Anonymous pages:                              408860.
+Pages stored in compressor:                   309414.
+Pages occupied by compressor:                  98995.
+Decompressions:                             19003223.
+Compressions:                               24162845.
+Pageins:                                     9873429.
+Pageouts:                                     189787.
+Swapins:                                           0.
+Swapouts:                                          0.
+
+================================
+       HEALTH CHECK COMPLETE
+================================
+================================
+       SYSTEM HEALTH REPORT
+================================
+
+Date and Time:
+Thu Jul  9 15:56:20 IST 2026
+
+Current User:
+apple
+
+System Uptime:
+15:56  up 35 days, 12:04, 2 users, load averages: 1.46 1.71 2.37
+
+Disk Usage:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   317Gi     4%    459k  3.3G    0%   /
+devfs            206Ki   206Ki     0Bi   100%     714     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   317Gi     1%       0  3.3G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   8.4Gi   317Gi     3%    1.4k  3.3G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   3.2Mi   317Gi     1%      67  3.3G    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   481Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.6Mi   481Mi     2%      31  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   2.9Mi   481Mi     1%      68  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   121Gi   317Gi    28%    968k  3.3G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+
+Memory Information:
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4892.
+Pages active:                                 392076.
+Pages inactive:                               386540.
+Pages speculative:                              5214.
+Pages throttled:                                   0.
+Pages wired down:                             119513.
+Pages purgeable:                               15434.
+"Translation faults":                      526342438.
+Pages copy-on-write:                         8780002.
+Pages zero filled:                         403639055.
+Pages reactivated:                          22202955.
+Pages purged:                                4597889.
+File-backed pages:                            382714.
+Anonymous pages:                              401116.
+Pages stored in compressor:                   308685.
+Pages occupied by compressor:                  98833.
+Decompressions:                             19003405.
+Compressions:                               24162845.
+Pageins:                                     9884345.
+Pageouts:                                     189787.
+Swapins:                                           0.
+Swapouts:                                          0.
+
+================================
+       HEALTH CHECK COMPLETE
+================================
+================================
+       SYSTEM HEALTH REPORT
+================================
+
+Hostname:
+Brajeshs-MacBook-Pro.local
+
+Operating System:
+ProductName:		macOS
+ProductVersion:		26.5.1
+BuildVersion:		25F80
+
+Date and Time:
+Thu Jul  9 16:00:53 IST 2026
+
+Current User:
+apple
+
+System Uptime:
+16:00  up 35 days, 12:08, 2 users, load averages: 1.27 1.44 2.06
+
+Disk Usage:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   318Gi     4%    459k  3.3G    0%   /
+devfs            206Ki   206Ki     0Bi   100%     714     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   318Gi     1%       0  3.3G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   8.4Gi   318Gi     3%    1.4k  3.3G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   3.2Mi   318Gi     1%      67  3.3G    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   481Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.6Mi   481Mi     2%      31  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   2.9Mi   481Mi     1%      68  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi   121Gi   318Gi    28%    968k  3.3G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+
+Memory Information:
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     8538.
+Pages active:                                 390913.
+Pages inactive:                               385488.
+Pages speculative:                              6070.
+Pages throttled:                                   0.
+Pages wired down:                             117504.
+Pages purgeable:                               14185.
+"Translation faults":                      526441690.
+Pages copy-on-write:                         8782303.
+Pages zero filled:                         403853388.
+Pages reactivated:                          22203243.
+Pages purged:                                4602540.
+File-backed pages:                            383784.
+Anonymous pages:                              398687.
+Pages stored in compressor:                   308318.
+Pages occupied by compressor:                  98680.
+Decompressions:                             19003772.
+Compressions:                               24162845.
+Pageins:                                     9885131.
+Pageouts:                                     189787.
+Swapins:                                           0.
+Swapouts:                                          0.
+
+================================
+       HEALTH CHECK COMPLETE
+================================
