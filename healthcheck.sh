@@ -32,8 +32,8 @@ echo ""
 echo "Memory Information:"
 vm_stat
 
-echo""
-echo"health check complete"
+echo ""
+echo "health check complete"
 echo ""
 echo "================================"
 echo "       HEALTH CHECK COMPLETE"
