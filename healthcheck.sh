@@ -38,3 +38,6 @@ echo ""
 echo "================================"
 echo "       HEALTH CHECK COMPLETE"
 echo "================================"
+
+echo ""
+echo "Deployment completed Sucessfully"
